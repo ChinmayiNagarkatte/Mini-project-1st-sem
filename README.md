@@ -1,3 +1,5 @@
 # Mini-project-1st-sem
 Automated nutrient management hydroponic system
-Longer description of project
+Hydroponics is a method of growing plants without soil using a nutrient-rich water solution. Maintaining the correct nutrient concentration and acidity is essential for healthy plant growth. Manual monitoring and dosing can lead to inconsistent electrical conductivity (EC), pH drift and delayed correction. This project proposes an automated nutrient management system that uses pH, EC, temperature and water-level sensors to monitor the reservoir. An ESP32 or Arduino controller compares the measurements with configurable crop and growth-stage targets and controls nutrient A/B and pH correction pumps in small pulses. The solution is mixed and measured again before further dosing. Safety checks stop dosing when readings are invalid or the reservoir level is too low. A proposed dashboard records measurements, dosing events and alerts. The system aims to reduce manual intervention and improve nutrient stability. Evaluation is planned using EC and pH stability, dosing accuracy, response time and resource efficiency. Actual experimental results are not available in the supplied presentation. 
+
+Keywords: Hydroponics, EC, pH, feedback control, ESP32, nutrient dosing, automation.
